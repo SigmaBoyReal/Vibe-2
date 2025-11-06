@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tes Kecepatan Reaksi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="home-container">
+        <h1>Tes Kecepatan Reaksi</h1>
+        <p>Seberapa cepat refleks Anda?</p>
+
+        <div class="button-wrapper">
+            <button id="startButton">Mulai Tes Reaksi</button>
+        </div>
+    </div>
+
+    <div id="game-container">
+        <button id="homeButton">Kembali</button>
+        
+        <p id="game-message">Klik di mana saja untuk memulai...</p>
+
+        <div id="gameOverOverlay" class="hidden">
+            <img src="images/image-removebg-preview.png" alt="Tengkorak" id="skullIcon">
+            <p id="gameOverMessage">Waktu Habis! Kamu Kalah!</p>
+            <div id="fire-container">
+                <div class="fire-particle"></div>
+                <div class="fire-particle"></div>
+                <div class="fire-particle"></div>
+                <div class="fire-particle"></div>
+                <div class="fire-particle"></div>
+                <div class="fire-particle"></div>
+                <div class="fire-particle"></div>
+            </div>
+            <small id="gameOverRestartText">Klik untuk Coba Lagi</small>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
